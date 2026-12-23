@@ -93,7 +93,7 @@ I spend most of my free time working on personal projects and experimenting with
 ### ▸ Contact Me
 
 <p align="center">
-  <a href="https://www.peeracode.com" target="_blank">
+  <a href="https://peeracode.com" target="_blank">
     <img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" />
   </a>
   <a href="mailto:peeranastyle.official@gmail.com" target="_blank">
