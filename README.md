@@ -50,65 +50,22 @@ I spend most of my free time working on personal projects and experimenting with
 
 ### ▸ Experience & Skills
 
-<table align="center">
-
-  <tr>
-    <th align="left">Frontend</th>
-    <td>
-      Next.js • React • TypeScript • TailwindCSS • shadcn/ui • Framer Motion • Sonner
-    </td>
-  </tr>
-
-  <tr>
-    <th align="left">Backend & Services</th>
-    <td>
-      Node.js • PHP • Python • Flask • Supabase • Supabase Auth • Supabase Storage • Redis
-    </td>
-  </tr>
-
-  <tr>
-    <th align="left">Databases</th>
-    <td>
-      PostgreSQL • MySQL • Redis • Supabase Database
-    </td>
-  </tr>
-
-  <tr>
-    <th align="left">Mobile</th>
-    <td>
-      Flutter • React Native
-    </td>
-  </tr>
-
-  <tr>
-    <th align="left">Cloud & Infrastructure</th>
-    <td>
-      Cloudflare • Vercel • Supabase
-    </td>
-  </tr>
-
-  <tr>
-    <th align="left">Programming Languages</th>
-    <td>
-      JavaScript • TypeScript • Python • PHP • C++ • C# • Swift • Lua
-    </td>
-  </tr>
-
-  <tr>
-    <th align="left">Tools</th>
-    <td>
-      Git • GitHub • VS Code • Cursor • Claude
-    </td>
-  </tr>
-
-  <tr>
-    <th align="left">Integrations</th>
-    <td>
-      Stripe • VerifyLabs
-    </td>
-  </tr>
-
-</table>
+| **Category** | **Experience & Skills** |
+|---|---|
+| **Frontend** | HTML5 • CSS3 • Next.js • React • Vite • TypeScript • Tailwind CSS • shadcn/ui • Framer Motion • Sonner |
+| **Backend & Services** | Laravel • Node.js • PHP • Python • Flask • Supabase • Redis |
+| **Databases** | PostgreSQL • MySQL • MariaDB • SQLite • Redis |
+| **Mobile Development** | Flutter • React Native |
+| **Desktop Development** | .NET • WPF • C# |
+| **Game Development** | Roblox Studio • Luau • Unity |
+| **Cloud & Infrastructure** | Cloudflare • Cloudflare Tunnel • Vercel • Supabase • Ubuntu Server • Nginx • Self-Hosting |
+| **DevOps & Deployment** | GitHub Actions • CI/CD • SSH • DNS • SSL/TLS • Linux • WSL |
+| **Programming Languages** | JavaScript • TypeScript • Python • PHP • C++ • C# • Swift • Lua • Luau • SQL |
+| **System Design** | REST API • Database Design • RBAC • Multi-Tenant Architecture • System Architecture |
+| **Testing & Security** | PHPUnit • UAT • Load Testing • Concurrency Testing • CSRF Protection • Session Management |
+| **Business & System Analysis** | Requirements Analysis • TOR • Scope of Work • Functional Workflows • Test Cases |
+| **Integrations** | Stripe • LINE Messaging API • LINE Login • LIFF • Webhooks |
+| **Tools** | Git • GitHub • VS Code • Cursor • Claude • OpenAI Codex |
 
 ---
 
