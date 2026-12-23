@@ -39,13 +39,7 @@
 
 <td align="center" width="30%">
 
-<img src="mypic.png" alt="PeeranaStyle's Photo" width="300" />
-
 <br><br>
-
-<a href="https://www.peeracode.com" target="_blank">
-  <img alt="Portfolio" src="https://img.shields.io/badge/Peeracode.com-000000?style=for-the-badge&logo=vercel&logoColor=white" />
-</a>
 
 </td>
   </tr>
