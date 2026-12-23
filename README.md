@@ -14,19 +14,19 @@
 
 ---
 
-### ▸ สวัสดีครับ ผมชื่อ พีรณฐกร สุ่ยหล้า
+### ▸ Hi, I'm Peeranathakorn Suilar
 
 <table width="100%">
   <tr>
     <td align="left" width="70%">
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=2500&pause=800&color=F7F7F7&background=00000000&center=false&vCenter=true&width=500&lines=สวัสดีครับ+ผม+พีรณฐกร+สุ่ยหล้า;ชอบสร้างระบบ+และ+เรียนรู้สิ่งใหม่ๆ;Full+Stack+Developer;Backend+Developer" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=2500&pause=800&color=F7F7F7&background=00000000&center=false&vCenter=true&width=500&lines=Hi!+I'm+Peeranathakorn+Suilar;Building+Systems+and+Learning+New+Things;Full+Stack+Developer;Backend+Developer" />
 
 <br>
 
-ผมชื่อ **พีรณฐกร สุ่ยหล้า**
+My name is **Peeranathakorn Suilar**.
 
-ปัจจุบันผมสนใจงานด้าน
+I'm currently interested in:
 * Web Development
 * Backend Development
 * API Development
@@ -34,7 +34,8 @@
 * Database Design
 * Roblox Development
 
-เวลาว่างส่วนใหญ่จะใช้ไปกับการทำโปรเจกต์ส่วนตัว ทดลองไอเดียใหม่ๆ โปรเจกต์ส่วนใหญ่ของผมเป็นโปรเจกต์ที่มีการใช้งานจริงหรือเป็นงานส่วนตัว จึงไม่ได้เปิดเผย Source Code ทั้งหมดบน GitHub
+I spend most of my free time working on personal projects and experimenting with new ideas. Most of my projects are either actively used in production or privately developed, so not all of my source code is publicly available on GitHub.
+
 </td>
 
 <td align="center" width="30%">
@@ -48,6 +49,7 @@
 ---
 
 ### ▸ Experience & Skills
+
 <table align="center">
 
   <tr>
@@ -95,7 +97,7 @@
   <tr>
     <th align="left">Tools</th>
     <td>
-      Git • GitHub • VS Code • Cursor • Claude 
+      Git • GitHub • VS Code • Cursor • Claude
     </td>
   </tr>
 
@@ -107,9 +109,10 @@
   </tr>
 
 </table>
+
 ---
 
-### ▸ ตอนนี้กำลังสนใจ
+### ▸ Current Interests
 
 ```text
 ✓ Software Development
@@ -125,7 +128,7 @@
 ### ▸ GitHub Stats
 
 <div align="center">
-        <img src="https://github-readme-streak-stats.herokuapp.com?user=PeeranaStyle&hide_border=true&theme=github-dark" width="420" />
+  <img src="https://github-readme-streak-stats.herokuapp.com?user=PeeranaStyle&hide_border=true&theme=github-dark" width="420" />
 </div>
 
 ---
@@ -150,6 +153,6 @@
 ---
 
 <p align="center">
-  ขอบคุณที่แวะเข้ามาครับ<br>
+  Thanks for stopping by!<br>
   <b>Keep Creating, Keep Learning 🚀</b>
 </p>
